@@ -102,7 +102,7 @@ async function demoteUser(bot, ctx) {
     deleteState(ctx);
     return false;
   }
-  if (targetUser[ctx.from.id].telegramId === OWNER_ID) {
+  if (targetUser[ctx.from.id].telegramId == OWNER_ID) {
     ctx.reply(
       "ایشون سازنده‌ی بات هستند. شما نمی‌توانید او را از ادمینی خارج کنید!",
     );

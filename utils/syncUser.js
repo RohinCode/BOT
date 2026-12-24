@@ -12,7 +12,7 @@ module.exports = async function syncUser(ctx) {
       },
       {
         upsert: true,
-        new: true,
+       returnDocument:"after",
         setDefaultsOnInsert: true,
       },
     );

@@ -64,10 +64,17 @@ module.exports = (bot) => {
     await ctx.answerCbQuery();
 
     await ctx.editMessageText(
-      "چنل‌ها و ربات‌های من🫴",
+
+      `چنل‌ها و ربات‌های من🫴
+1: تو چنل در مورد برنامه نویسی فعالیت می‌کنم و اگه پروژه‌ی قابل ارائه‌ای داشته باشم اینجا آپلود می‌کنم
+2: اگر لینک هر ویدیویی که در پیام رسان‌های مختلفی آپلود شده رو به ربات دانلودر بفرستی برات دانلود می‌کنه
+4:  توی ربات js runner می‌تونی کد جاوااسکریپت بفرستی و خروجی رو مشاهده کنی`,
       Markup.inlineKeyboard([
         [Markup.button.url("چنل", "https://t.me/RohinCode")],
-        [Markup.button.url("ربات دانلودر", "https://t.me/DownloadRohinbot")],
+        [
+          Markup.button.url("ربات دانلودر", "https://t.me/DownloadRohinbot"),
+          Markup.button.url("js runner", "https://t.me/Js-runnerBot"),
+        ],
         [Markup.button.callback("برگشت🔙", "back")],
       ]),
     );

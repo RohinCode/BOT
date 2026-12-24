@@ -1,7 +1,5 @@
 const crypto = require("crypto");
 const Payload = require("../models/Payload");
-const OWNER_ID = process.env.OWNER_ID;
-const User = require("../models/Users");
 const isAdmin = require("../middlewares/isAdmin");
 module.exports = (bot) => {
   bot.on("document", isAdmin, async (ctx) => {

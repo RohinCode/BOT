@@ -1,4 +1,3 @@
-const User = require("../../models/Users");
 const isAdmin = require("../../middlewares/isAdmin");
 
 module.exports = (bot) => {
@@ -30,6 +29,8 @@ module.exports = (bot) => {
 
 حذف کردن فایل‌ها
 /deleteDocument
+
+برای ذخیره‌ی فایلی فقط کافیه اون رو به صورت فایل بفرستی. بعدش یه لینک بهت ارسال میشه. هرکسی که اون لینک رو داشته باشه می‌تونه به فایل دسترسی پیدا کنه
 `,
     );
   });
