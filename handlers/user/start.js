@@ -73,7 +73,7 @@ module.exports = (bot) => {
         [Markup.button.url("چنل", "https://t.me/RohinCode")],
         [
           Markup.button.url("ربات دانلودر", "https://t.me/DownloadRohinbot"),
-          Markup.button.url("js runner", "https://t.me/Js-runnerBot"),
+          Markup.button.url("js runner", "https://t.me/Js_runnerBot"),
         ],
         [Markup.button.callback("برگشت🔙", "back")],
       ]),
