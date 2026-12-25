@@ -10,7 +10,11 @@ module.exports = async (ctx, next) => {
       userId: ctx.from?.id,
       username: ctx.from?.username,
       updateType: ctx.updateType,
+      chatType: ctx.chat?.type,
+      chatId: ctx.chat?.id,
     });
+    
+    if (ctx.chat?.type !== "private") return;
 
     try {
       await ctx.reply("خطایی در اجرای درخواست رخ داد ❌");
